@@ -1,0 +1,54 @@
+{"timestamp": "2026-11-08T00:08:00", "source": "network", "host": "CAM-LOBBY-01", "event": "flow", "src_ip": "10.0.5.21", "dst_ip": "10.0.2.40", "dst_port": 554, "bytes_out": 35651584}
+{"timestamp": "2026-11-08T02:13:00", "source": "auth", "host": "WS-03", "event": "windows_logon", "user": "bob", "src_ip": "10.0.1.13", "status": "success"}
+{"timestamp": "2026-11-08T02:15:00", "source": "sysmon", "host": "WS-03", "event": "process_create", "user": "bob", "process": "rclone.exe", "pid": 6612, "command_line": "rclone.exe copy C:\\Shares\\Finance remote:archive-bkt --transfers 16"}
+{"timestamp": "2026-11-08T02:16:00", "source": "network", "host": "WS-03", "event": "flow", "src_ip": "10.0.1.13", "dst_ip": "45.77.12.9", "dst_port": 443, "bytes_out": 1468006400}
+{"timestamp": "2026-11-08T02:22:00", "source": "network", "host": "WS-03", "event": "flow", "src_ip": "10.0.1.13", "dst_ip": "45.77.12.9", "dst_port": 443, "bytes_out": 817889280}
+{"timestamp": "2026-11-08T04:09:00", "source": "network", "host": "CAM-LOBBY-01", "event": "flow", "src_ip": "10.0.5.21", "dst_ip": "10.0.2.40", "dst_port": 554, "bytes_out": 27262976}
+{"timestamp": "2026-11-08T08:12:00", "source": "network", "host": "CAM-LOBBY-01", "event": "flow", "src_ip": "10.0.5.21", "dst_ip": "10.0.2.40", "dst_port": 554, "bytes_out": 36700160}
+{"timestamp": "2026-11-08T09:02:00", "source": "auth", "host": "WS-04", "event": "windows_logon", "user": "carol", "src_ip": "10.0.1.14", "status": "success"}
+{"timestamp": "2026-11-08T09:20:00", "source": "auth", "host": "WS-01", "event": "windows_logon", "user": "alice", "src_ip": "10.0.1.11", "status": "success"}
+{"timestamp": "2026-11-08T09:21:00", "source": "auth", "host": "WS-03", "event": "windows_logon", "user": "bob", "src_ip": "10.0.1.13", "status": "success"}
+{"timestamp": "2026-11-08T09:39:00", "source": "auth", "host": "WS-05", "event": "windows_logon", "user": "dave", "src_ip": "10.0.1.15", "status": "success"}
+{"timestamp": "2026-11-08T10:20:00", "source": "auth", "host": "SRV-WEB-01", "event": "ssh_login", "user": "alice", "src_ip": "10.0.1.11", "dst_port": 22, "status": "success"}
+{"timestamp": "2026-11-08T10:39:00", "source": "sysmon", "host": "WS-04", "event": "process_create", "user": "carol", "process": "outlook.exe", "pid": 1646, "command_line": ""}
+{"timestamp": "2026-11-08T10:39:00", "source": "auth", "host": "SRV-DB-01", "event": "ssh_login", "user": "dave", "src_ip": "10.0.1.15", "dst_port": 22, "status": "success"}
+{"timestamp": "2026-11-08T10:39:05", "source": "network", "host": "WS-04", "event": "flow", "src_ip": "10.0.1.14", "dst_ip": "13.107.42.12", "dst_port": 443, "bytes_out": 27262976}
+{"timestamp": "2026-11-08T11:17:00", "source": "sysmon", "host": "WS-04", "event": "process_create", "user": "carol", "process": "code.exe", "pid": 4375, "command_line": ""}
+{"timestamp": "2026-11-08T11:17:05", "source": "network", "host": "WS-04", "event": "flow", "src_ip": "10.0.1.14", "dst_ip": "13.107.42.12", "dst_port": 443, "bytes_out": 13631488}
+{"timestamp": "2026-11-08T11:29:00", "source": "sysmon", "host": "WS-01", "event": "process_create", "user": "alice", "process": "teams.exe", "pid": 1357, "command_line": ""}
+{"timestamp": "2026-11-08T11:29:05", "source": "network", "host": "WS-01", "event": "flow", "src_ip": "10.0.1.11", "dst_ip": "142.250.0.14", "dst_port": 443, "bytes_out": 33554432}
+{"timestamp": "2026-11-08T11:31:00", "source": "sysmon", "host": "WS-03", "event": "process_create", "user": "bob", "process": "excel.exe", "pid": 2863, "command_line": ""}
+{"timestamp": "2026-11-08T11:31:05", "source": "network", "host": "WS-03", "event": "flow", "src_ip": "10.0.1.13", "dst_ip": "13.107.42.12", "dst_port": 443, "bytes_out": 7340032}
+{"timestamp": "2026-11-08T11:42:00", "source": "sysmon", "host": "WS-04", "event": "process_create", "user": "carol", "process": "excel.exe", "pid": 4070, "command_line": ""}
+{"timestamp": "2026-11-08T11:42:05", "source": "network", "host": "WS-04", "event": "flow", "src_ip": "10.0.1.14", "dst_ip": "142.250.0.14", "dst_port": 443, "bytes_out": 11534336}
+{"timestamp": "2026-11-08T11:47:00", "source": "sysmon", "host": "WS-05", "event": "process_create", "user": "dave", "process": "teams.exe", "pid": 6225, "command_line": ""}
+{"timestamp": "2026-11-08T11:47:05", "source": "network", "host": "WS-05", "event": "flow", "src_ip": "10.0.1.15", "dst_ip": "142.250.0.14", "dst_port": 443, "bytes_out": 32505856}
+{"timestamp": "2026-11-08T11:59:00", "source": "sysmon", "host": "WS-05", "event": "process_create", "user": "dave", "process": "chrome.exe", "pid": 8363, "command_line": ""}
+{"timestamp": "2026-11-08T11:59:05", "source": "network", "host": "WS-05", "event": "flow", "src_ip": "10.0.1.15", "dst_ip": "142.250.0.14", "dst_port": 443, "bytes_out": 20971520}
+{"timestamp": "2026-11-08T12:03:00", "source": "network", "host": "CAM-LOBBY-01", "event": "flow", "src_ip": "10.0.5.21", "dst_ip": "10.0.2.40", "dst_port": 554, "bytes_out": 28311552}
+{"timestamp": "2026-11-08T12:19:00", "source": "sysmon", "host": "WS-01", "event": "process_create", "user": "alice", "process": "chrome.exe", "pid": 8161, "command_line": ""}
+{"timestamp": "2026-11-08T12:19:05", "source": "network", "host": "WS-01", "event": "flow", "src_ip": "10.0.1.11", "dst_ip": "142.250.0.14", "dst_port": 443, "bytes_out": 8388608}
+{"timestamp": "2026-11-08T12:45:00", "source": "sysmon", "host": "WS-03", "event": "process_create", "user": "bob", "process": "excel.exe", "pid": 6134, "command_line": ""}
+{"timestamp": "2026-11-08T12:45:00", "source": "sysmon", "host": "WS-05", "event": "process_create", "user": "dave", "process": "code.exe", "pid": 3450, "command_line": ""}
+{"timestamp": "2026-11-08T12:45:05", "source": "network", "host": "WS-03", "event": "flow", "src_ip": "10.0.1.13", "dst_ip": "13.107.42.12", "dst_port": 443, "bytes_out": 34603008}
+{"timestamp": "2026-11-08T12:45:05", "source": "network", "host": "WS-05", "event": "flow", "src_ip": "10.0.1.15", "dst_ip": "13.107.42.12", "dst_port": 443, "bytes_out": 30408704}
+{"timestamp": "2026-11-08T12:59:00", "source": "sysmon", "host": "WS-01", "event": "process_create", "user": "alice", "process": "outlook.exe", "pid": 1612, "command_line": ""}
+{"timestamp": "2026-11-08T12:59:05", "source": "network", "host": "WS-01", "event": "flow", "src_ip": "10.0.1.11", "dst_ip": "142.250.0.14", "dst_port": 443, "bytes_out": 18874368}
+{"timestamp": "2026-11-08T13:13:00", "source": "sysmon", "host": "WS-03", "event": "process_create", "user": "bob", "process": "chrome.exe", "pid": 7228, "command_line": ""}
+{"timestamp": "2026-11-08T13:13:05", "source": "network", "host": "WS-03", "event": "flow", "src_ip": "10.0.1.13", "dst_ip": "13.107.42.12", "dst_port": 443, "bytes_out": 8388608}
+{"timestamp": "2026-11-08T13:18:00", "source": "sysmon", "host": "WS-03", "event": "process_create", "user": "bob", "process": "outlook.exe", "pid": 6685, "command_line": ""}
+{"timestamp": "2026-11-08T13:18:05", "source": "network", "host": "WS-03", "event": "flow", "src_ip": "10.0.1.13", "dst_ip": "142.250.0.14", "dst_port": 443, "bytes_out": 3145728}
+{"timestamp": "2026-11-08T13:43:00", "source": "sysmon", "host": "WS-01", "event": "process_create", "user": "alice", "process": "chrome.exe", "pid": 2034, "command_line": ""}
+{"timestamp": "2026-11-08T13:43:05", "source": "network", "host": "WS-01", "event": "flow", "src_ip": "10.0.1.11", "dst_ip": "13.107.42.12", "dst_port": 443, "bytes_out": 40894464}
+{"timestamp": "2026-11-08T13:59:00", "source": "sysmon", "host": "WS-01", "event": "process_create", "user": "alice", "process": "teams.exe", "pid": 1125, "command_line": ""}
+{"timestamp": "2026-11-08T13:59:05", "source": "network", "host": "WS-01", "event": "flow", "src_ip": "10.0.1.11", "dst_ip": "13.107.42.12", "dst_port": 443, "bytes_out": 11534336}
+{"timestamp": "2026-11-08T15:03:00", "source": "sysmon", "host": "WS-03", "event": "process_create", "user": "bob", "process": "chrome.exe", "pid": 7977, "command_line": ""}
+{"timestamp": "2026-11-08T15:03:05", "source": "network", "host": "WS-03", "event": "flow", "src_ip": "10.0.1.13", "dst_ip": "142.250.0.14", "dst_port": 443, "bytes_out": 37748736}
+{"timestamp": "2026-11-08T15:31:00", "source": "sysmon", "host": "WS-01", "event": "process_create", "user": "alice", "process": "teams.exe", "pid": 4162, "command_line": ""}
+{"timestamp": "2026-11-08T15:31:05", "source": "network", "host": "WS-01", "event": "flow", "src_ip": "10.0.1.11", "dst_ip": "13.107.42.12", "dst_port": 443, "bytes_out": 11534336}
+{"timestamp": "2026-11-08T15:35:00", "source": "sysmon", "host": "WS-05", "event": "process_create", "user": "dave", "process": "code.exe", "pid": 2294, "command_line": ""}
+{"timestamp": "2026-11-08T15:35:05", "source": "network", "host": "WS-05", "event": "flow", "src_ip": "10.0.1.15", "dst_ip": "52.96.0.10", "dst_port": 443, "bytes_out": 31457280}
+{"timestamp": "2026-11-08T16:12:00", "source": "network", "host": "CAM-LOBBY-01", "event": "flow", "src_ip": "10.0.5.21", "dst_ip": "10.0.2.40", "dst_port": 554, "bytes_out": 39845888}
+{"timestamp": "2026-11-08T16:57:00", "source": "sysmon", "host": "WS-03", "event": "process_create", "user": "bob", "process": "code.exe", "pid": 1294, "command_line": ""}
+{"timestamp": "2026-11-08T16:57:05", "source": "network", "host": "WS-03", "event": "flow", "src_ip": "10.0.1.13", "dst_ip": "13.107.42.12", "dst_port": 443, "bytes_out": 6291456}
+{"timestamp": "2026-11-08T20:11:00", "source": "network", "host": "CAM-LOBBY-01", "event": "flow", "src_ip": "10.0.5.21", "dst_ip": "10.0.2.40", "dst_port": 554, "bytes_out": 39845888}

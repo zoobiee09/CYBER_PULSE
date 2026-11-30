@@ -1,0 +1,63 @@
+{
+ "_note": "Simulated threat-intel feed (stand-in for AbuseIPDB / OTX / VirusTotal).",
+ "185.220.101.47": {
+  "reputation": "malicious",
+  "score": 97,
+  "tags": [
+   "tor-exit",
+   "ssh-bruteforce"
+  ],
+  "country": "DE"
+ },
+ "45.77.12.9": {
+  "reputation": "suspicious",
+  "score": 71,
+  "tags": [
+   "vps-hosting",
+   "newly-observed"
+  ],
+  "country": "US"
+ },
+ "52.96.0.10": {
+  "reputation": "benign",
+  "score": 0,
+  "tags": [
+   "microsoft-365"
+  ],
+  "country": "US"
+ },
+ "142.250.0.14": {
+  "reputation": "benign",
+  "score": 0,
+  "tags": [
+   "google"
+  ],
+  "country": "US"
+ },
+ "13.107.42.12": {
+  "reputation": "benign",
+  "score": 0,
+  "tags": [
+   "microsoft-teams"
+  ],
+  "country": "US"
+ },
+ "103.145.13.88": {
+  "reputation": "malicious",
+  "score": 94,
+  "tags": [
+   "iot-botnet-scanner",
+   "telnet-bruteforce"
+  ],
+  "country": "VN"
+ },
+ "91.92.248.17": {
+  "reputation": "malicious",
+  "score": 99,
+  "tags": [
+   "botnet-c2",
+   "irc"
+  ],
+  "country": "NL"
+ }
+}

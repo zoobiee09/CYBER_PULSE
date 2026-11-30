@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+sandbox/*.json
+sandbox/*.log
+.venv/
+web/node_modules/
+sandbox/uploads/
+.venv2/
+.pytest_cache/
+*.tsbuildinfo

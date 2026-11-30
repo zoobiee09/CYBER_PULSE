@@ -1,0 +1,230 @@
+{
+ "_note": "Curated subset of MITRE ATT&CK Enterprise for offline use. Swap for the full STIX bundle (attack-stix-data) later.",
+ "techniques": [
+  {
+   "id": "T1110.001",
+   "name": "Brute Force: Password Guessing",
+   "tactic": "Credential Access",
+   "keywords": [
+    "failed_login_spike",
+    "ssh",
+    "brute",
+    "password",
+    "failure"
+   ],
+   "detection": "Many failed auth attempts from one source in a short window.",
+   "mitigations": [
+    "block_ip",
+    "add_watchlist",
+    "disable_user"
+   ]
+  },
+  {
+   "id": "T1110.003",
+   "name": "Brute Force: Password Spraying",
+   "tactic": "Credential Access",
+   "keywords": [
+    "spray",
+    "many_users"
+   ],
+   "detection": "Few attempts each against many accounts from one source.",
+   "mitigations": [
+    "block_ip",
+    "add_watchlist"
+   ]
+  },
+  {
+   "id": "T1078",
+   "name": "Valid Accounts",
+   "tactic": "Initial Access / Persistence",
+   "keywords": [
+    "success_after_failures",
+    "unknown_ip",
+    "compromised",
+    "login"
+   ],
+   "detection": "Successful login following failures, or from a never-seen source.",
+   "mitigations": [
+    "disable_user",
+    "revoke_token",
+    "block_ip"
+   ]
+  },
+  {
+   "id": "T1021.004",
+   "name": "Remote Services: SSH",
+   "tactic": "Lateral Movement",
+   "keywords": [
+    "ssh",
+    "remote",
+    "lateral"
+   ],
+   "detection": "SSH sessions between hosts that do not normally communicate.",
+   "mitigations": [
+    "isolate_host",
+    "block_ip"
+   ]
+  },
+  {
+   "id": "T1105",
+   "name": "Ingress Tool Transfer",
+   "tactic": "Command and Control",
+   "keywords": [
+    "curl",
+    "wget",
+    "download",
+    "stage"
+   ],
+   "detection": "Download utilities fetching files from external IPs.",
+   "mitigations": [
+    "kill_process",
+    "isolate_host",
+    "block_ip"
+   ]
+  },
+  {
+   "id": "T1571",
+   "name": "Non-Standard Port",
+   "tactic": "Command and Control",
+   "keywords": [
+    "4444",
+    "non_standard_port",
+    "beacon",
+    "c2",
+    "6667"
+   ],
+   "detection": "Outbound traffic to uncommon ports such as 4444.",
+   "mitigations": [
+    "block_ip",
+    "isolate_host"
+   ]
+  },
+  {
+   "id": "T1059.001",
+   "name": "Command and Scripting Interpreter: PowerShell",
+   "tactic": "Execution",
+   "keywords": [
+    "powershell",
+    "-enc",
+    "encodedcommand",
+    "script"
+   ],
+   "detection": "Encoded or obfuscated PowerShell command lines.",
+   "mitigations": [
+    "kill_process",
+    "isolate_host"
+   ]
+  },
+  {
+   "id": "T1567.002",
+   "name": "Exfiltration to Cloud Storage",
+   "tactic": "Exfiltration",
+   "keywords": [
+    "rclone",
+    "cloud",
+    "exfil_volume",
+    "upload",
+    "bucket",
+    "megasync"
+   ],
+   "detection": "Sync tools uploading large volumes to cloud storage.",
+   "mitigations": [
+    "kill_process",
+    "block_ip",
+    "isolate_host",
+    "disable_user"
+   ]
+  },
+  {
+   "id": "T1048",
+   "name": "Exfiltration Over Alternative Protocol",
+   "tactic": "Exfiltration",
+   "keywords": [
+    "exfil_volume",
+    "unknown_destination",
+    "bytes_out"
+   ],
+   "detection": "Unusually large outbound transfer to a new destination.",
+   "mitigations": [
+    "block_ip",
+    "isolate_host"
+   ]
+  },
+  {
+   "id": "T1039",
+   "name": "Data from Network Shared Drive",
+   "tactic": "Collection",
+   "keywords": [
+    "shares",
+    "finance",
+    "network_share"
+   ],
+   "detection": "Bulk reads from network shares by an account that rarely touches them.",
+   "mitigations": [
+    "disable_user",
+    "isolate_host"
+   ]
+  },
+  {
+   "id": "T1036",
+   "name": "Masquerading",
+   "tactic": "Defense Evasion",
+   "keywords": [
+    "hidden_file",
+    "/tmp/.",
+    "masquerade"
+   ],
+   "detection": "Hidden or misleadingly named files and binaries.",
+   "mitigations": [
+    "kill_process",
+    "isolate_host"
+   ]
+  },
+  {
+   "id": "T1078.001",
+   "name": "Valid Accounts: Default Accounts",
+   "tactic": "Initial Access / Persistence",
+   "keywords": [
+    "telnet_login",
+    "default_credentials",
+    "iot"
+   ],
+   "detection": "Logins with vendor default credentials, typical for IoT devices exposed to the internet.",
+   "mitigations": [
+    "disable_user",
+    "isolate_host",
+    "block_ip"
+   ]
+  },
+  {
+   "id": "T1071",
+   "name": "Application Layer Protocol (C2)",
+   "tactic": "Command and Control",
+   "keywords": [
+    "beaconing",
+    "c2",
+    "heartbeat",
+    "6667"
+   ],
+   "detection": "Regular, low-volume periodic connections from a host to an external server.",
+   "mitigations": [
+    "block_ip",
+    "isolate_host"
+   ]
+  },
+  {
+   "id": "T1046",
+   "name": "Network Service Discovery",
+   "tactic": "Discovery",
+   "keywords": [
+    "internal_scan",
+    "scan",
+    "probe"
+   ],
+   "detection": "One host connecting to many internal peers on the same port in a short window.",
+   "mitigations": [
+    "isolate_host"
+   ]
+  }
+ ]
+}
